@@ -17,7 +17,6 @@ screenshots
 scripts/*.mjs
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -26,3 +25,4 @@ scripts/*.mjs
 *.njsproj
 *.sln
 *.sw?
+config.bat

@@ -6,11 +6,23 @@ convertir visitas en reservas directas por WhatsApp (+51 925 771 480).
 
 ## Stack
 
-- [React](https://react.dev) + [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vitejs.dev)
-- [Tailwind CSS v4](https://tailwindcss.com) (CSS-first, sin `tailwind.config.js`)
+Stack principal (frontend):
+
+- [React 19](https://react.dev) + [TypeScript 6](https://www.typescriptlang.org/)
+- [Vite 8](https://vitejs.dev) con [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react)
+- [Tailwind CSS v4](https://tailwindcss.com) (CSS-first, sin `tailwind.config.js`) + [@tailwindcss/vite](https://www.npmjs.com/package/@tailwindcss/vite)
 - Íconos SVG inline propios (sin librería externa)
 - Google Fonts: Inter + Playfair Display
+
+Herramientas de calidad:
+
+- [oxlint](https://oxc.rs/docs/guide/usage/linter/oxlint.html) — linter (script `npm run lint`)
+- [puppeteer-core](https://pptr.dev) — verificación automatizada en navegador (`scripts/verify.mjs`)
+- [@types/node](https://www.npmjs.com/package/@types/node) — tipos para el entorno de Node
+
+Entorno:
+
+- [Node.js](https://nodejs.org) v18+ con npm (gestor de paquetes)
 
 ## Clonar y abrir el proyecto en local
 
