@@ -12,6 +12,26 @@ convertir visitas en reservas directas por WhatsApp (+51 925 771 480).
 - Íconos SVG inline propios (sin librería externa)
 - Google Fonts: Inter + Playfair Display
 
+## Clonar y abrir el proyecto en local
+
+Requisitos: [Node.js](https://nodejs.org) (v18 o superior) y npm.
+
+```bash
+# 1. Clona el repositorio
+git clone https://github.com/giudev0427/HospedajeBuenosAiresCangallo.git
+
+# 2. Entra en la carpeta del proyecto
+cd HospedajeBuenosAiresCangallo
+
+# 3. Instala las dependencias
+npm install
+
+# 4. Arranca el servidor de desarrollo
+npm run dev
+```
+
+Abre en el navegador: **http://localhost:5173**
+
 ## Comandos
 
 ```bash
